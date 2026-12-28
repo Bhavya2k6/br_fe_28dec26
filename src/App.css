@@ -1,0 +1,35 @@
+*{
+	font-size:2vw;
+	text-align:center;
+	font-family:Cambria;
+}
+body{
+	background-color:azure;
+}
+
+.fc{
+	border:solid;
+	padding:2%;
+	margin:auto;
+	width:60%;
+	border-radius:40px;
+	background-color:white;
+}
+.btn{
+	margin:2%;
+}
+.nav{
+	background-color:black;
+}
+.nav a{
+	color:white;
+	text-decoration:none;
+	margin:2vw;
+}
+textarea{
+	resize:none;
+}
+table{
+	width:80%;
+	margin:auto;
+}
